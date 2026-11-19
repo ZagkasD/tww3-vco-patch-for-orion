@@ -3,9 +3,9 @@ local missions = {
 [[
  		mission
 	{
-		victory_type vco_victory_type_wef_ori_1_oak_of_ages;
-		key vco_route_victory;
-		issuer VCO_ISSUER_IME_1;
+		victory_type vco_victory_type_pow_ext_wef_ori_1;
+		key wh_main_short_victory;
+		issuer wh_main_short_victory;
 		primary_objectives_and_payload
 		{
 			objective
@@ -62,8 +62,8 @@ local missions = {
 [[
     mission
 	{
-		victory_type vco_victory_type_wef_ori_2_laurelorn_forest;
-		key vco_route_victory;
+		victory_type vco_victory_type_pow_ext_wef_ori_2;
+		key wh_main_long_victory;
 		issuer VCO_ISSUER_IME_2;
 		primary_objectives_and_payload
 		{
