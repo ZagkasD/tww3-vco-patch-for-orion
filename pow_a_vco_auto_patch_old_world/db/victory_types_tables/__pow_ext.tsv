@@ -27,6 +27,9 @@ vco_victory_type_pow_ext_skv_clan_moulder_3	2	0	domination	long	true
 vco_victory_type_pow_ext_wef_drycha_1	0	0	short	short	true
 vco_victory_type_pow_ext_wef_drycha_2	1	0	long	long	true
 vco_victory_type_pow_ext_wef_drycha_3	2	0	domination	long	true
+vco_victory_type_pow_ext_wef_ori_1	0	0	short	short	true
+vco_victory_type_pow_ext_wef_ori_2	1	0	long	long	true
+vco_victory_type_pow_ext_wef_ori_3	2	0	domination	long	true
 vco_victory_type_pow_ext_wef_sisters_of_twilight_1	0	0	short	short	true
 vco_victory_type_pow_ext_wef_sisters_of_twilight_2	1	0	long	long	true
 vco_victory_type_pow_ext_wef_sisters_of_twilight_3	2	0	domination	long	true
