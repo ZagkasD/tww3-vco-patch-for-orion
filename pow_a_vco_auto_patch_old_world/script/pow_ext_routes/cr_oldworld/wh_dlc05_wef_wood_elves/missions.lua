@@ -4,7 +4,7 @@ local missions = {
  		mission
 	{
 		victory_type vco_victory_type_wef_ori_1_oak_of_ages;
-		key vco_route_victory;
+		key wh_main_short_victory;
 		issuer VCO_ISSUER_IME_1;
 		primary_objectives_and_payload
 		{
