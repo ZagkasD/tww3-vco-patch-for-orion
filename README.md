@@ -2,9 +2,6 @@
 
 A minimal patch that adds a missing victory route for **Orion (Wood Elves)** on the **Old World** campaign map in *Total War: Warhammer III*, using the **POW (Patch for Old World)** auto-loading system.
 
-**TODO:** Add the two other mission routes as well as the events/battles.
-
-
 ## Why VCO breaks on the Old World map
 
 VCO defines all its victory missions against the default campaign map (`main_warhammer`). Every objective references concrete database keys:
@@ -31,3 +28,12 @@ Orion (the Wood Elves DLC faction) had no Route I victory defined for the Old Wo
 ## Dependencies
 
 - **Victory Conditions Overhaul (VCO)** — required.
+
+## TODOs
+
+- Add the remaining mission route (Route III) as well as all Route I/II/III follow-up events, dilemmas, and quest battles adapted for `cr_oldworld`.
+- Investigate and remove `game_victory;` in Route II (`missions.lua`): POW routes normally omit `game_victory;` (as in Route I and sibling POW Wood Elf routes) and rely on `vco_victory_payload_all_campaign_victory_dummy`; having `game_victory;` sends the game to the campaign victory screen upon completing Route II.
+- Fix Route II's Castle Drachenfels follow-up chain for `cr_oldworld`:
+  - **Invalid IE region in `vco_custom_mission_orion_drachenfels`:** VCO targets `GEN_CND_REGION = wh3_main_combi_region_blackstone_post` (`victory_conditions_overhaul/db/cdir_events_mission_option_junctions_tables/vco.tsv`), which does not exist on `cr_oldworld` (Castle Drachenfels is `cr_oldworld_region_castle_drachenfels`), so the `MOVE_TO_REGION` mission fails to resolve and blocks the quest battle unless patched.
+  - **IE coordinates on `vco_custom_quest_orion_drachenfels`:** The quest battle marker in `victory_conditions_overhaul/db/missions_tables/vco.tsv` uses IE coordinates (`location_x = 311`, `location_y = 477`) and needs a `cr_oldworld` coordinate override in `pow_a_vco_auto_patch_old_world/db/missions_tables/__pow_ext.tsv`.
+- Fix the vanilla `in_worldroots_invasions` bug on `cr_oldworld`: when a Worldroots ritual invasion triggers, `scroll_camera_for_intervention()` errors on the missing Immortal Empires region key `wh3_main_combi_region_the_oak_of_ages`, leaving `in_worldroots_invasions` permanently active and jamming `intervention_manager` so subsequent queued dilemmas (including Orion's Route II dilemma `vco_wef_ori_dilemma_darkling_spirit`) never pop up.

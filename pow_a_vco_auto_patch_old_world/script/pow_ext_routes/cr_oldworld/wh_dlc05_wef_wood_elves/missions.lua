@@ -1,4 +1,3 @@
-
 local missions = {
 [[
  		mission
