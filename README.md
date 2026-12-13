@@ -4,7 +4,6 @@ A minimal patch that adds a missing victory route for **Orion (Wood Elves)** on 
 
 **TODO:** Add the two other mission routes as well as the events/battles.
 
-**TODO2:** Update the factions that need to be destroyed for route 1. Currently almost all are too far away in the old world.
 
 ## Why VCO breaks on the Old World map
 
@@ -27,17 +26,8 @@ No manifest entry is needed — the dispatcher handles everything.
 Orion (the Wood Elves DLC faction) had no Route I victory defined for the Old World map. This patch adds **Route I — "Oak of Ages"** by placing a mission file in the routes directory, where POW's dispatcher auto-discovers it.
 
 ## What Changed
-
-Three files in `pow_a_vco_auto_patch_old_world`:
-
-| File | Change |
-|---|---|
-| `script/pow_ext_routes/cr_oldworld/wh_dlc05_wef_wood_elves/missions.lua` | **New file** — Orion Route I mission, using Old World map keys for regions, factions, and set-piece battles. Auto-discovered by POW's dispatcher. |
-| `db/victory_types_tables/__pow_ext.tsv` | Added one row: `vco_victory_type_pow_ext_wef_orion_1` (short route, short length). |
-| `text/db/!!zzz_pow_extended_dialog.loc.tsv` | Added mission description text and display name ("Route I - Oak of Ages"). |
-
+`script/pow_ext_routes/cr_oldworld/wh_dlc05_wef_wood_elves/missions.lua` | **New file** — Orion Route I 
 
 ## Dependencies
 
 - **Victory Conditions Overhaul (VCO)** — required.
-- **POW — Patch for Old World** — required. This patch adds a mission file to POW's routes directory.
