@@ -1,4 +1,6 @@
---TODO: Investigate game_victory in route 2. POW routes normally omit `game_victory;` (as in Route I and sibling POW Wood Elf routes) and rely on `vco_victory_payload_all_campaign_victory_dummy`.
+--TODO: Investigate game_victory in route 2. POW routes normally omit `game_victory;` (as in Route I and sibling POW Wood Elf routes) and rely on `vco_victory_payload_all_campaign_victory_dummy`. Need to remove it. After completing route 2, the game goes to victory screen, instead of playing the dilemma.
+
+--TODO: Fix 1. **Invalid IE region in `vco_custom_mission_orion_drachenfels`:** VCO targets `GEN_CND_REGION = wh3_main_combi_region_blackstone_post` ([vco.tsv](file:///C:/Users/dimos/Mod%20Development/tww3-vco-patch-for-orion/victory_conditions_overhaul/db/cdir_events_mission_option_junctions_tables/vco.tsv#L34)). That region does not exist on `cr_oldworld` (Castle Drachenfels is `cr_oldworld_region_castle_drachenfels`), so the `MOVE_TO_REGION` mission will fail to generate/resolve and block the quest battle unless patched. Immortal Empires coordinates on `vco_custom_quest_orion_drachenfels`:** The quest battle marker in [vco.tsv](file:///C:/Users/dimos/Mod%20Development/tww3-vco-patch-for-orion/victory_conditions_overhaul/db/missions_tables/vco.tsv#L64) uses IE coordinates (`location_x = 311`, `location_y = 477`) and does not yet have a `cr_oldworld` coordinate override in [__pow_ext.tsv](file:///C:/Users/dimos/Mod%20Development/tww3-vco-patch-for-orion/pow_a_vco_auto_patch_old_world/db/missions_tables/__pow_ext.tsv).
 
 local missions = {
 [[
