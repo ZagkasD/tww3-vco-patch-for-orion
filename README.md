@@ -2,6 +2,14 @@
 
 A minimal patch that adds a missing victory route for **Orion (Wood Elves)** on the **Old World** campaign map in *Total War: Warhammer III*, using the **POW (Patch for Old World)** auto-loading system.
 
+## Download & Installation
+
+1. Download the latest `.pack` file from the [Releases](https://github.com/ZagkasD/tww3-vco-patch-for-orion/releases/latest) page.
+2. Copy `pow_a_vco_auto_patch_old_world.pack` into your game's `data` folder:
+   `<Steam>\steamapps\common\Total War WARHAMMER III\data\`
+3. Enable the mod in the Total War Launcher or your Mod Manager (replace or load above the base POW Auto-Patch pack if installed).
+4. Start a **new campaign** as Orion on the Old World map (VCO missions are initialized at campaign start).
+
 ## Why VCO breaks on the Old World map
 
 VCO defines all its victory missions against the default campaign map (`main_warhammer`). Every objective references concrete database keys:
@@ -28,6 +36,7 @@ Orion (the Wood Elves DLC faction) had no Route I victory defined for the Old Wo
 ## Dependencies
 
 - **Victory Conditions Overhaul (VCO)** — required.
+- **The Old World Campaign** (`cr_oldworld`) — required.
 
 ## TODOs
 

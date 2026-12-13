@@ -5,3 +5,4 @@
 /.awb/
 /.agents
 /logs/
+*.pack
