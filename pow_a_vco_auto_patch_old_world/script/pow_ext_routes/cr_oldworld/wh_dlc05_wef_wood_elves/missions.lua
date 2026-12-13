@@ -1,3 +1,4 @@
+--TODO: Investigate game_victory in route 2. POW routes normally omit `game_victory;` (as in Route I and sibling POW Wood Elf routes) and rely on `vco_victory_payload_all_campaign_victory_dummy`.
 
 local missions = {
 [[
