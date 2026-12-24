@@ -69,5 +69,6 @@ return {
     { hash = "86c02259aab9ebe9", faction = "wh2_main_skv_clan_moulder" },           -- Clan Moulder: Flesh-augment purchases
     { hash = "af435d1a3c4e96f1", faction = "wh_main_vmp_vampire_counts" },          -- Vampire Counts: Ossified Portal dilemma
     { hash = "e5cbeae0323e1a5e", faction = "wh2_dlc16_wef_drycha" },               -- Drycha: Unlikely Alliance dilemma
+    { hash = "pow_ext_wef_orion", faction = "wh_dlc05_wef_wood_elves" },           -- Orion: Old World victory cleanup
   } },
 };
